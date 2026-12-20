@@ -2665,6 +2665,9 @@
   "b069ded57ef01684": "Başlangıç metinlerini gözden geçir",
   "01f591cca48d38b4": "Düzenleyiciyi yeni API'ye yükselt",
   "10205cfa484b5416": "Bölünmüş görünümde pencere yeniden boyutlandırıldığında kenar çubuğunun neden sıçradığını bul",
+  "d6064ab3de2ceb9b": "Bu gönderme denemesi unutulsun mu?",
+  "95f6e6eb39eb739a": "İletim doğrulanmadı. Orijinal mesaj yine de ulaşabilir.",
+  "5862b59a59f2ffb3": "Taslağınız burada kalacaktır. Bu denemeyi unutursanız yeniden göndermek ayrı bir yan sohbet başlatır.",
   "df4fdf30955a7955": "Önbellek süresi dolmadan sıkıştırılıyor…",
   "01072a167f10eb08": "Sıkıştırılıyor…",
   "cd7b04b6cf312a8e": "Önbellek süresi dolmadan otomatik sıkıştırıldı",
@@ -5888,6 +5891,7 @@
   "68a6002c522ab033": ["Dosya okundu +", ["count"], " daha"],
   "27b24e3e8eaada60": [["path"], " okundu +", ["count"], " daha"],
   "1eda8f0046341481": [["path"], " okundu"],
+  "9934be8a15d616f3": [["amount"], " (kısmi)"],
   "730cbd27813906fc": [
     [
       "count",
@@ -7291,6 +7295,7 @@
   "f1f3d81d2a97f0ed": "Başlatılıyor...",
   "463a465f7da99e88": "Git'i başlat",
   "f138b297bd462725": "Git eylem seçenekleri",
+  "2f138fe15b316411": "Toplamlar yükleniyor",
   "52a49c91029053f0": "Klasör",
   "49ab62abc64e7594": "Varsayılan dal",
   "105f99a4e5b6c362": "Dosyalar",
@@ -7907,6 +7912,7 @@
   "08ff4b5e32bc46b8": "Eşleşen proje yok.",
   "6392f9e0f61ae70c": "Henüz proje yok",
   "19df05d390e2c3ae": "Tüm projeleri göster",
+  "2c9a9539e606d4fd": "Seçili ortamlarda iş parçacığı yok",
   "84fa7d3765db7e84": "Henüz iş parçacığı yok",
   "5a1318ba39deca58": [
     {
@@ -8874,6 +8880,17 @@
   "3b890173a6021412": "Etkin iş parçacıklarını yeniden sıralamak için bu ortamın sunucusunu güncelleyin.",
   "54604e3f4e62f601": ["\"", ["name"], "\" grubunun sabitlemesi kaldırılsın mı?"],
   "a7c968e6e1d16e87": "Bu işlem, grubun iş parçacıklarını sabitlenen bölümünüzden çıkarır.",
+  "7bac7ac07f4f49f6": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " iş parçacığının sabitlemesi kaldırılsın mı?"],
+        "other": [["count"], " iş parçacığının sabitlemesi kaldırılsın mı?"]
+      }
+    ]
+  ],
+  "d6c1accd646153b4": "Bu işlem, bu iş parçacıklarını sabitlenenler bölümünüzden çıkarır.",
   "d1b05dce314d9c1e": "Bu iş parçacığının sabitlemesi kaldırılsın mı?",
   "d76787f796274a3c": ["\"", ["title"], "\" iş parçacığının sabitlemesi kaldırılsın mı?"],
   "6695b76e97426e7a": "Bu işlem, iş parçacığını sabitlenen bölümünüzden çıkarır.",
@@ -9963,7 +9980,6 @@
   "1b701d046029f013": "Dosya tarayıcıda açılamadı",
   "e302f2ff8b95e12b": "Göreli yol kopyalanamadı",
   "62464c2e857ca14f": "Tam yol kopyalanamadı",
-  "b0f0eb1ac68d5dc8": "Pano API'si kullanılamıyor.",
   "c0da2587fc795ced": "Medyayı önizle",
   "ca22903258f8a238": "Tümleşik tarayıcıda aç",
   "46377bad527326ed": "İndir",
@@ -10072,28 +10088,9 @@
   "af6bc7ae73374c91": "Çalışma geçmişi yükleniyor",
   "015a485547489ae6": "Henüz mesaj yok",
   "70267e0b78c1df51": "Konuşmayı başlatmak için bir mesaj gönderin.",
-  "8c2d81e40e6a8454": [
-    {
-      "i": 1,
-      "v": "v"
-    },
-    " ",
-    {
-      "i": 2,
-      "v": "v"
-    },
-    {
-      "t": "ArrowRightIcon",
-      "i": 3
-    },
-    {
-      "i": 4,
-      "v": "v"
-    },
-    " token"
-  ],
-  "1ef62b9636671aea": [
-    "Bağlam sıkıştırıldı ",
+  "34cd7ecdba15034c": "Bağlam sıkıştırıldı",
+  "6e66ea25a61c51a4": [
+    "(",
     {
       "i": 1,
       "v": "v"
@@ -10106,7 +10103,7 @@
       "i": 3,
       "v": "v"
     },
-    " token"
+    " token)"
   ],
   "5e304d3afa0b58f1": "Yönlendirme ile kesildi",
   "a060187e70ab99ff": "Yeni model",
@@ -11097,6 +11094,7 @@
       }
     }
   ],
+  "08e4f118ba567126": "Yeniden denemek için bekleniyor",
   "46119b67f9a0235a": ["Devam zamanı: ", ["time"]],
   "d476966d0432c477": ["Sıfırlama: ", ["time"]],
   "48ccf4190b671dc7": ["Sıfırlanma: ", ["time"]],
@@ -12655,6 +12653,7 @@
   "6040bfe66c32b5d2": "Çalışma alanı sorgusu başarısız oldu.",
   "ba30c99f384b47e2": ["'", ["path"], "' mevcut değil."],
   "889dc706634b035f": "Klasör yüklenemiyor.",
+  "fd0322cdd77dacec": "Dosya indirme hazırlanıyor…",
   "5b1c5de444b1e917": "Dosya indirilemedi",
   "d498e8e9a32fe62b": "Sunucuya ulaşılamadı.",
   "0f6d03b1323bca27": "Bir şeyler ters gitti. Tekrar deneyin.",
@@ -13253,7 +13252,7 @@
     " oturum geçmişinizi okuyabilir."
   ],
   "f38cfff76578bff1": "Projelerimi bul",
-  "1c90379ba4454864": "Sınırları kontrol etmek için oturum açma bilgilerini okuyabilen bu ajanların kullanım istatistiklerini de göster",
+  "1c90379ba4454864": "Bu ajanların kullanım istatistiklerini de göster (limitleri kontrol etmek için T3 Code ajanların oturum bilgisini okuyabilir)",
   "2b05cda909713662": [
     {
       "i": 1,
@@ -13784,6 +13783,7 @@
       }
     ]
   ],
+  "ddadb39f4b251309": [["count"], "+ dosya"],
   "f192df1431dc553d": [["app"], " içinde görüntülendi"],
   "b220feac2662ad6e": "görüntülendi",
   "5ed25b84783d8069": "Bu onay işaretleri sunucuda değil, burada tutulur",
@@ -17494,6 +17494,7 @@
   "7654e172ff3b2511": "Tuş ataması kaldırılamıyor",
   "f8c163a469780599": "Tuş ataması kaldırılmadı.",
   "0d1271defa812dae": "keybindings.json dosyasını aç",
+  "7baeba88b961ec4c": "Ortam genelinde ayar. Değiştirmek için Tüm projeler seçeneğini seçin.",
   "ba861fd9cbf4595e": "Tuş atamalarını değiştirmek için bir ortama bağlanın.",
   "d2579ef5c9a5da83": "Bu bağlantı tuş atamalarını görüntüleyebilir ancak değiştiremez.",
   "64b7e0256ef5677d": "T3 Code bu koşulu henüz tanımıyor. Yine de kaydedilebilir, ancak çalışma zamanı sağlamadığı sürece eşleşmeyebilir.",
@@ -18916,7 +18917,7 @@
     " üzerindeki T3 Code'u güncelleyin."
   ],
   "13d4f258e93f1dc1": "Sağlayıcı değişkenlerinin okuduğu gizli anahtar sağlayıcılarını yönetmek için bir ortam bağlayın.",
-  "88466f5a03be2419": "Ortam genelinde ayar. Değiştirmek için bir ortam seçin.",
+  "613ad09677b05c45": "Ortam genelinde ayar. Değiştirmek için Tüm projeler seçeneğini seçin.",
   "086f5a6d6476d383": [
     {
       "i": 1,
@@ -21003,7 +21004,7 @@
   "6c454ad3dfb0f8f3": "Düşünme",
   "3b240ec4e6df5717": "Kapalı",
   "a520461deea14bce": "Minimum",
-  "9c53bd6985434b6b": "Oluştur",
+  "9c53bd6985434b6b": "Build",
   "6ed51e90d2c55baf": "Plan",
   "9e38d44d094d1f21": [["position"], ". seçenek için bir kimlik gerekiyor."],
   "83a7ec0c25191300": [["position"], ". seçenek: \"", ["id"], "\" kimliği iki kez kullanılmış."],
@@ -21096,7 +21097,6 @@
   "e84e6c201ab89df1": "Devralınan değere sıfırla",
   "ee3a7b625ec7399d": "Bu bağlantı birincil ortamdaki ayarları değiştirme iznine sahip değil.",
   "68449937bfdab97c": "Bu ayarı değiştirmek için seçilen ortamı yeniden bağlayın.",
-  "2e31de228d8d4aa6": "Ortam genelinde ayar. Değiştirmek için bir ortam seçin.",
   "ef28651b439c7ef2": "Bu cihazda kaydedildi. Değiştirmek için Tüm projeler'i seçin.",
   "4bec371d2bc40155": "Seçili ortamlar arasında karma",
   "3e5dfaef8d5cc08a": "Bu proje için geçersiz kılındı",
@@ -23694,5 +23694,7 @@
   "db7510b9fd01d062": "Geçersiz kılmalar",
   "4b0d04596075e4c8": "Her depo varsayılan hesabı kullanır. Belirli bir sahip veya depo için başka bir oturum kullanmak üzere geçersiz kılma ekleyin.",
   "1c62629150f90c20": "Bu sahibin tüm depoları",
-  "d474542c17ada902": "Geçersiz kılma ekle"
+  "d474542c17ada902": "Geçersiz kılma ekle",
+  "8077d6efcae6cf94": "Sorunlar yükleniyor",
+  "cd87cdd348f8dc82": "Sorunlar yüklenemedi"
 }

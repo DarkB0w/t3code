@@ -48,6 +48,7 @@ describe("intl-polyfills", () => {
     expect((Intl.PluralRules as { polyfilled?: boolean }).polyfilled).toBe(true);
     expect(new Intl.DisplayNames(["en"], { type: "language" }).of("fr")).toBe("French");
     expect(new Intl.PluralRules("pl").select(2)).toBe("few");
+    expect(Intl.PluralRules.supportedLocalesOf(["tr"])).toEqual(["tr"]);
   });
 
   it("follows a device time zone change", () => {
